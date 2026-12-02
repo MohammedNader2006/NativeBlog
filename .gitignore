@@ -1,0 +1,15 @@
+# Dependencies (restore with `composer install`)
+/vendor/
+
+# Secrets - never commit these
+/config/mail.php
+.env
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs
+*.log

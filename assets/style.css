@@ -1,0 +1,233 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+
+:root {
+    --ink: #172033;
+    --muted: #6b7280;
+    --primary: #635bff;
+    --line: #e8eaf1;
+    --surface: #fff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #f7f8fc;
+    color: var(--ink);
+    min-height: 100vh;
+}
+
+.site-nav {
+    background: #151a2d;
+    padding: 14px 0;
+    box-shadow: 0 5px 25px #10172a18;
+}
+
+.navbar-brand {
+    font-family: Manrope, sans-serif;
+    letter-spacing: -.5px;
+}
+
+.brand-mark {
+    display: inline-grid;
+    place-items: center;
+    background: var(--primary);
+    width: 30px;
+    height: 30px;
+    border-radius: 9px;
+    margin-right: 7px;
+}
+
+.hero {
+    background: linear-gradient(120deg, #171d35, #33316c 65%, #665cff);
+    border-radius: 26px;
+    padding: 58px;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero:after {
+    content: "";
+    position: absolute;
+    width: 320px;
+    height: 150px;
+    border: 1px solid #ffffff20;
+    border-radius: 50%;
+    right: -60px;
+    top: -120px;
+    box-shadow: 0 0 0 45px #ffffff08, 0 0 0 90px #ff000006;
+}
+
+.hero h1 {
+    font: 800 clamp(2rem, 5vw, 3.6rem) Manrope;
+    letter-spacing: -2px;
+    max-width: 650px;
+}
+
+.hero p {
+    color: #d7d8ef;
+    max-width: 580px;
+}
+
+.eyebrow {
+    color: #a9a5ff;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: .75rem;
+}
+
+.panel,
+.post-card,
+.auth-panel,
+.stat-card {
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    box-shadow: 0 8px 30px #20284a08;
+}
+
+.post-card {
+    height: 100%;
+    transition: .2s;
+    overflow: hidden;
+}
+
+.post-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 35px #20284a12;
+}
+
+.post-cover {
+    height: 8px;
+    background: linear-gradient(90deg, #635bff, #a69fff);
+}
+
+.post-card .card-body {
+    padding: 24px;
+}
+
+.post-card h3 {
+    font: 700 1.18rem Manrope;
+    letter-spacing: -.4px;
+}
+
+.muted {
+    color: var(--muted);
+}
+
+.tag {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 30px;
+    background: #f0efff;
+    color: #5149d8;
+    font-size: .76rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.btn-primary {
+    background: var(--primary);
+    border-color: var(--primary);
+}
+
+.btn-primary:hover {
+    background: #5149e8;
+    border-color: #5149e8;
+}
+
+.form-control,
+.form-select {
+    padding: 11px 13px;
+    border-color: #e1e4ed;
+    border-radius: 10px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #928cff;
+    box-shadow: 0 0 0 .2rem #635bff18;
+}
+
+.auth-panel {
+    max-width: 480px;
+    margin: 30px auto;
+    padding: 34px;
+}
+
+.auth-panel h1 {
+    font: 800 1.8rem Manrope;
+}
+
+.page-title {
+    font: 800 2rem Manrope;
+    letter-spacing: -1px;
+}
+
+.stat-card {
+    padding: 22px;
+}
+
+.stat-number {
+    font: 800 2rem Manrope;
+}
+
+.table>:not(caption)>*>* {
+    padding: 14px;
+}
+
+.table thead th {
+    font-size: .78rem;
+    text-transform: uppercase;
+    letter-spacing: .7px;
+    color: #73798a;
+    background: #fafbfe;
+}
+
+.post-content {
+    font-size: 1.08rem;
+    line-height: 1.9;
+    white-space: normal;
+}
+
+.post-content p {
+    margin-bottom: 1.2rem;
+}
+
+.footer {
+    background: #151a2d;
+    color: #aeb3c4;
+}
+
+.comment {
+    border-bottom: 1px solid var(--line);
+    padding: 17px 0;
+}
+
+.sidebar-link {
+    display: block;
+    padding: 10px 13px;
+    border-radius: 10px;
+    color: #4b5265;
+    text-decoration: none;
+}
+
+.sidebar-link:hover {
+    background: #f0efff;
+    color: #5149d8;
+}
+
+@media(max-width:767px) {
+    .hero {
+        padding: 35px 25px;
+    }
+
+    .auth-panel {
+        padding: 25px;
+        margin: 15px auto;
+    }
+}
